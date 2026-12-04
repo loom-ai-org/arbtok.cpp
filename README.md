@@ -1,3 +1,5 @@
+> **This functionality is now native to o2i loom exports. This repository is no longer needed or maintained.**
+
 # arbtok.cpp
 
 A C++17 port of [arbtok](https://github.com/TigreGotico/arbtok), rule-based Arabic text-to-IPA with tashkeel diacritization. For each function it ports, the port gives the same bytes as the Python package. `PARITY.md` names the reference versions, lists the whole public surface with the status of each name, and records the gaps.
